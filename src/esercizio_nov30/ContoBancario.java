@@ -12,9 +12,7 @@ public class ContoBancario {
 			System.out.println("Saldo iniziale: " + saldo + " euro");
 	}
 		
-		public void saldoBancario() {
-			
-		}
+
 	
 		public void versamento(double importo) { // metodo di versamento
 			saldo = saldo + importo;
